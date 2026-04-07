@@ -1,0 +1,18 @@
+=== RAPORT Z WYKONANIA ALGORYTMU ZACHŁANNEGO (TSP) ===
+
+�ania:  0.000016 sekund
+Całkowita dlugość trasy:  28.67
+Trasa (indeksy miast): 0->1->4->3->2->0
+--------------------------------------------------
+Zbiór danych: test_kwadrat_z_srodkiem
+Liczba miast: 5
+Czas działania:  0.000009 sekund
+Całkowita dlugość trasy:  44.14
+Trasa (indeksy miast): 0->4->1->2->3->0
+--------------------------------------------------
+Zbiór danych: test_linia_prosta
+Liczba miast: 5
+Czas działania:  0.000008 sekund
+Całkowita dlugość trasy:  16.00
+Trasa (indeksy miast): 0->1->2->3->4->0
+--------------------------------------------------
